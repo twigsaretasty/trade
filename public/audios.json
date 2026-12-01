@@ -9212,7 +9212,7 @@
       "show": "Legally Blonde",
       "tour": "Sacramento Music Circus",
       "date": "2016-06-18",
-      "time": "U",
+      "time": "E",
       "master": "Unknown",
       "media_type": "audio",
       "cast": "Lauren Zakrin (Elle Woods), James Michael Lambert (Emmett Forrest), Jordan Bondurant (Warner Huntington III), Ryah Nixon (Paulette), Shannon O'Boyle (Vivienne Kensington), Grace Stockdale (Brooke Wyndham), Paul Schoeffler (Professor Callahan), Alexandra Fassler (Margot), Lauren Nicole Chapman (Serena), Brinie Wallace (Pilar), Ryann Redmond (Enid)",
@@ -10515,6 +10515,23 @@
       "nft": false,
       "format": "M4A x2 + MOV",
       "size": "1.36 GB"
+    },
+    {
+      "id": 2042610,
+      "show": "Legally Blonde",
+      "tour": "Third UK Tour",
+      "date": "2026-07-08",
+      "time": "M",
+      "master": "Bixiaaa",
+      "media_type": "audio",
+      "cast": "Hannah Lowther (alt Elle Woods), George Crawford (Emmett Forrest), Jamie Chatterton (Warner Huntington III), Karen Mavundukure (Paulette), Annabelle Terry (Vivienne Kensington), Jocasta Almgill (Brooke Wyndham), Adam Cooper (Professor Callahan), Daisy Twells (alt Margot), Rosanna Harris (Serena), Remi Ferdinand (Pilar), Ty-Reece Stewart (Kyle), Keanna Bloomfield (Enid), Raiaz Fisher (s/w Kate/Chutney), Lauren Hampton (s/w Whitney), Bradley Delarobel (Carlos), James Lim (Ensemble), Aaron Shales (Ensemble), Jamie Tait (Ensemble), Louie Wood (Ensemble), Dylan Gordon-Jones (Ensemble)",
+      "notes": "",
+      "amount_recorded": "complete",
+      "gifting_status": "Gift at your Discretion",
+      "limited_status": "Unrestricted",
+      "nft": false,
+      "format": "MP3 x2",
+      "size": "283.7 MB"
     },
     {
       "id": 2039443,
@@ -14083,6 +14100,23 @@
     }
   ],
   "Smash": [
+    {
+      "id": 2013578,
+      "show": "Smash",
+      "tour": "Open Rehearsal",
+      "date": "2024-02-08",
+      "time": "M",
+      "master": "bobbyskazoo",
+      "media_type": "audio",
+      "cast": "Robyn Hurder (Ivy), Brooks Ashmanskas (Nigel), Krysta Rodriguez (Tracy), Alex Brightman (Jerry), Kristine Nielsen (Susan), Jonalyn Saxer (Karen), Bella Coppola (Chloe), Yvette Nicole Brown (Anita), Nihar Duvvuri (Scott), Casey Garvin (Charlie), Katie Webber (Ensemble), Tanairi Sade Vazquez (Ensemble), Jake Trammel (Ensemble), Sarah Sigman (Ensemble), Brian Shepard (Ensemble), JJ Niemann (Ensemble), Connor McRory (Ensemble), Caleb Marshall-Villarreal (Ensemble), Megan Kane (Ensemble), Ashley Blair Fitzgerald (Ensemble), Tiffany Engen (Ensemble), Jonathan Duvelson (Ensemble), Jim Borstelmann (Ensemble), Giovanni Bonaventura (Ensemble), Wendi Bergamini (Ensemble)",
+      "notes": "<p>First performance of the open rehearsals! Recorded from the rear right orchestra. A bit muddled here and there, occasional noise from snackers, and the people in front of me were whispering throughout the show. Includes Susan Stroman’s speeches before each act.</p><p><br></p><p>Do not post on any platform (TikTok, Tumblr, YouTube, Reddit etc.). Please list as bobbyskazoo’s master. Feel free to trade as normal; never to be gifted or sold.</p>",
+      "amount_recorded": "complete",
+      "gifting_status": "Never Gift",
+      "limited_status": "Unrestricted",
+      "nft": false,
+      "format": "M4A x2",
+      "size": "400.7 MB"
+    },
     {
       "id": 2015414,
       "show": "Smash",
