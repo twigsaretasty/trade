@@ -2746,7 +2746,6 @@
     "The Music Man | Second Broadway Revival | 2000-07-04 | Unknown | Video",
     "The Music Man | Second Broadway Revival | 2001-02-13 | Unknown | Video",
     "The Music Man | Broadway Center Stage | 2019-02-09 | Unknown | Audio",
-    "The Music Man | Third US National Tour (Non-Equity) | 2002-02-21 | house-cam | Video",
     "The Music Man | BBC Radio | 1995 | soundboard | Audio",
     "The Music Man | Stratford Festival | 2018-08-21 (M) | purplesummertrades | Audio",
     "The Music Man | Arena Stage | 2012-07-20 (2) | Unknown | Audio",
@@ -2857,7 +2856,6 @@
     "Legally Blonde | First US National Tour | 2009-02-28 | singinglars | Audio",
     "Legally Blonde | West End | 2010-06-29 | Unknown | Audio",
     "Legally Blonde | Regent's Park Open Air Theatre | 2022-07-02 (M) | Theatrical Legends | Audio",
-    "Legally Blonde | Brazil | 2024-07-20 | Unknown | Audio",
     "Legally Blonde | Madrid | 2023-10-07 (M) | solasthewolf | Video | NFT Forever",
     "Legally Blonde | Brazil | 2024 | house-cam | Video",
     "Legally Blonde | First US National Tour | 2009-10-21 | SunsetBlvd79 | Video | NFT Forever",
@@ -2874,8 +2872,11 @@
     "Legally Blonde | Singapore Repertory Theatre | 2026-08-01 | arainydayinnewyork | Audio",
     "Legally Blonde | Third UK Tour | 2026-10 | hitmewithyourbethshot | Video | NFT: 2027-04-18",
     "Legally Blonde | Third UK Tour | 2026-11-03 | batbootlegs | Audio",
+    "Legally Blonde | Brazil | 2024 (4) | Unknown | Video",
     "The Muppet Show Live | The Hollywood Playhouse | 2001-12-09 | pro-shot | Video",
     "Three Days of Rain | Broadway | 2006-04-13 | Pigerty | Video"
   ],
-  "inprogress": []
+  "inprogress": [
+    "The Music Man | Third US National Tour (Non-Equity) | 2002-02-21 | house-cam | Video"
+  ]
 }
