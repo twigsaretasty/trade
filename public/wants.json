@@ -557,7 +557,6 @@
     "Groundhog Day | Melbourne | 2024-02-03 (M) | onesmallstar | Audio",
     "Groundhog Day | Melbourne | 2024-04-18 | onesmallstar | Audio",
     "Groundhog Day | Melbourne | 2024-03-08 | Diodenes Of Catania | Audio",
-    "Groundhog Day | The Old Vic Revival | 2023-08-12 | bikinibottomday | Video",
     "Groundhog Day | The Old Vic Revival | 2023-08-08 | bikinibottomday | Video",
     "Groundhog Day | Melbourne | 2024-01 (2) | onesmallstar | Video",
     "Groundhog Day | Melbourne | 2024-01-25 | onesmallstar | Audio",
@@ -809,7 +808,6 @@
     "Lempicka | Broadway | 2024-05 (2) | StarCuffedJeans | Video",
     "Lempicka | La Jolla Playhouse | 2022-07-24 (M) | Token Goat | Audio",
     "Lempicka | Broadway | 2024-04 (1) | StarCuffedJeans | Video",
-    "Lempicka | 29-Hour Reading | 2023-01-07 (M) | house-cam | Video",
     "Lempicka | Broadway | 2024-05-10 | TJonC | Audio",
     "Lempicka | Broadway | 2024-03-19 | bobbyskazoo | Audio",
     "Lempicka | Broadway | 2024-05-08 (M) | bobbyskazoo | Audio",
@@ -2501,9 +2499,7 @@
     "Hairspray | Broadway | 2003 | Conductor Cam | Video",
     "Hairspray | Broadway | 2006-07-22 (2) | Unknown | Audio",
     "Hairspray | Second Muny Revival | 2026-06 | APebbleCalledDare | Video | NFT: 2027-03-01",
-    "Lempicka | Broadway | 2024-05 (1) | StarCuffedJeans | Video",
     "Lettice and Lovage | The Acting Company Benefit | 2016-06-13 | lvpblues | Audio",
-    "The Lion King | Broadway | 1997-11-16 | Unknown | Video",
     "The Little Mermaid | Workshop Demo | 2003-02 | Demo | Audio",
     "Little Shop of Horrors | Broadway | 2003-09-23 | Pigerty | Video",
     "Little Shop of Horrors | Broadway | 2004-08-19 | Unknown | Audio",
@@ -2553,7 +2549,6 @@
     "Little Shop of Horrors | Off-Broadway Revival | 2022-07-20 (M) | Today4UTomorrow4Lulu | Audio",
     "Little Shop of Horrors | Off-Broadway Revival | 2022-08-24 | juniper47 | Audio",
     "Little Shop of Horrors | Off-Broadway Revival | 2022-08-21 (M) | Black Death | Audio",
-    "Little Shop of Horrors | Off-Broadway Revival | 2022-02-13 (M) | shesmydoctor | Video",
     "Little Shop of Horrors | Off-Broadway Revival | 2019-09-25 | aces94 | Audio",
     "Little Shop of Horrors | Off-Broadway Revival | 2019-10-17 | aces94 | Audio",
     "Little Shop of Horrors | Off-Broadway Revival | 2019-11-22 (2) | Unknown | Audio",
@@ -2788,7 +2783,6 @@
     "Newsies | First Muny Revival | 2026-07 | APebbleCalledDare | Video | NFT: 2027-03-01",
     "Next to Normal | Barrington Stage Company | 2024-08-23 (M) | shesmydoctor | Video",
     "The Odd Couple | Third Broadway Revival | 2005-10-25 | Pigerty | Video",
-    "Pippin | First Broadway Revival | 2013-07-13 | SunsetBlvd79 | Video",
     "Pippin | Fifth US National Tour | 2014-10-23 | SJ Bernly | Video",
     "Pippin | World AIDS Day Benefit Concert | 2004-11-29 | Pigerty | Video",
     "Pippin | Broadway | 1976 | Unknown | Audio",
@@ -2877,6 +2871,12 @@
     "Three Days of Rain | Broadway | 2006-04-13 | Pigerty | Video"
   ],
   "inprogress": [
-    "The Music Man | Third US National Tour (Non-Equity) | 2002-02-21 | house-cam | Video"
+    "Pippin | First Broadway Revival | 2013-07-13 | SunsetBlvd79 | Video",
+    "The Lion King | Broadway | 1997-11-16 | Unknown | Video",
+    "The Music Man | Third US National Tour (Non-Equity) | 2002-02-21 | house-cam | Video",
+    "Little Shop of Horrors | Off-Broadway Revival | 2022-02-13 (M) | shesmydoctor | Video",
+    "Groundhog Day | The Old Vic Revival | 2023-08-12 | bikinibottomday | Video",
+    "Lempicka | 29-Hour Reading | 2023-01-07 (M) | house-cam | Video",
+    "Lempicka | Broadway | 2024-05 (1) | StarCuffedJeans | Video"
   ]
 }
