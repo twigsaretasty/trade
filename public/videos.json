@@ -3296,6 +3296,23 @@
       "nft": false,
       "format": "VOB (with smalls)",
       "size": "8.66 GB"
+    },
+    {
+      "id": 2004068,
+      "show": "Groundhog Day",
+      "tour": "The Old Vic Revival",
+      "date": "2023-08-12",
+      "time": "E",
+      "master": "bikinibottomday",
+      "media_type": "video",
+      "cast": "Andy Karl (Phil Connors), Tanisha Spring (Rita Hanson), Andrew Langtree (Ned Ryerson), Eve Norris (Nancy Taylor), Chris Jenkins (Gus), Nick Hayes (Ralph), Ashlee Irish (Larry), Ben Redfern (Buster), Kamilla Fernandes (Debbie), Billy Nevers (Fred), Annie Wensak (Mrs. Lancaster), Durone Stokes (Deputy), Jacqueline Hughes (Piano Teacher), Jez Unwin (Jenson), Aimée Fisher (Joelle), Mark Pearce (Sheriff), Zack Guest (s/w Billy), Matthew Whennell-Clark (s/w Hot Dog Seller)",
+      "notes": "Great 4K capture of the run’s original closing date before the extension! There is a minor head obstruction on the bottom right that doesn’t block off much. There is also a pole obstruction on the far right that blocks off a little bit of action. Increased wandering / readjustment and unfocusing throughout leading to some wide shots and missed action. Includes curtain call, audio is fed from external source.",
+      "amount_recorded": "complete",
+      "gifting_status": "Gift at your Discretion",
+      "limited_status": "Unrestricted",
+      "nft": false,
+      "format": "",
+      "size": ""
     }
   ],
   "Gutenberg! The Musical!": [
@@ -5752,6 +5769,42 @@
       "size": "8.55 GB"
     }
   ],
+  "Lempicka": [
+    {
+      "id": 2023047,
+      "show": "Lempicka",
+      "tour": "29-Hour Reading",
+      "date": "2023-01-07",
+      "time": "M",
+      "master": "house-cam",
+      "media_type": "video",
+      "cast": "Eden Espinosa (Tamara de Lempicka), Amber Iman (Rafaela), Andrew Samonsky (Tadeusz Lempicki), Heath Saunders (Marinetti), Natalie Joy Johnson (Suzy Solidor)",
+      "notes": "Act 2 only.",
+      "amount_recorded": "partial",
+      "gifting_status": "Gift at your Discretion",
+      "limited_status": "Unrestricted",
+      "nft": false,
+      "format": "",
+      "size": ""
+    },
+    {
+      "id": 2027539,
+      "show": "Lempicka",
+      "tour": "Broadway",
+      "date": "2024-05 (1)",
+      "time": "U",
+      "master": "StarCuffedJeans",
+      "media_type": "video",
+      "cast": "Eden Espinosa (Tamara de Lempicka), Amber Iman (Rafaela), Andrew Samonsky (Tadeusz Lempicki), George Abud (Marinetti), Natalie Joy Johnson (Suzy Solidor), Nathaniel Stampley (The Baron), Beth Leavel (The Baroness), Zoe Glick (Kizette), Nicholas Ward (Ensemble), Mary Page Nance (s/w Ensemble), Khori Michelle Petinaud (Ensemble), Jimin Moon (Ensemble), Abby Matsusaka (Ensemble), Holli' Conway (Ensemble), Kyle Brown (Ensemble), Stephen Brower (Ensemble), Lauren Blackman (Ensemble), Alex Aquilino (Ensemble)",
+      "notes": "",
+      "amount_recorded": "complete",
+      "gifting_status": "Gift at your Discretion",
+      "limited_status": "Unrestricted",
+      "nft": false,
+      "format": "",
+      "size": ""
+    }
+  ],
   "The Lightning Thief: The Percy Jackson Musical": [
     {
       "id": 26680,
@@ -5789,6 +5842,23 @@
     }
   ],
   "The Lion King": [
+    {
+      "id": 8998,
+      "show": "The Lion King",
+      "tour": "Broadway",
+      "date": "1997-11-16",
+      "time": "E",
+      "master": "Unknown",
+      "media_type": "video",
+      "cast": "Jason Raize (Simba), John Vickery (Scar), Samuel E. Wright (Mufasa), Tsidii Le Loka (Rafiki), Heather Headley (Nala), Geoff Hoyle (Zazu), Max Casella (Timon), Tom Alan Robbins (Pumbaa), Tracy Nicole Chapman (Shenzi), Stanley Wayne Mathis (Banzai), Kevin Cahoon (Ed), Gina Breedlove (Sarabi)",
+      "notes": "Filmed RIGHT after opening night on Broadway when the show was still fresh. Shot from one of the boxes, resulting in an extreme angle (think near-perpendicular) so you can see into the wings and watch the actors slacking. Sound is great and it's very well shot for a vid of its age though there is a touch of gen loss. Circle of Life is near perfect despite a little bit of washout. Occasionally labeled as a different video from October 25, but it is the same, and the November video is the correct date.",
+      "amount_recorded": "complete",
+      "gifting_status": "Gift at your Discretion",
+      "limited_status": "Unrestricted",
+      "nft": false,
+      "format": "",
+      "size": ""
+    },
     {
       "id": 1117755,
       "show": "The Lion King",
@@ -5928,6 +5998,23 @@
       "nft": false,
       "format": "MP4",
       "size": "5.11 GB"
+    },
+    {
+      "id": 1130792,
+      "show": "Little Shop of Horrors",
+      "tour": "Off-Broadway Revival",
+      "date": "2022-02-13",
+      "time": "M",
+      "master": "shesmydoctor",
+      "media_type": "video",
+      "cast": "Josh Daniel (u/s Seymour), Tammy Blanchard (Audrey), Christian Borle (Orin/Others), Tom Alan Robbins (Mr. Mushnik), Joy Woods (Chiffon), Aveena Sawyer (Crystal), Tatiana Lofton (Ronnette), Aaron Arnell Harrington (Voice of Audrey II)",
+      "notes": "Shot around heads and partially blind shot due to ushers, urchin-focused and favors the action in the center. A couple of brief dropouts throughout and some camera wandering.",
+      "amount_recorded": "complete",
+      "gifting_status": "Gift at your Discretion",
+      "limited_status": "Unrestricted",
+      "nft": false,
+      "format": "",
+      "size": ""
     },
     {
       "id": 1130164,
@@ -7897,6 +7984,25 @@
       "nft": false,
       "format": "MP4",
       "size": "7.31 GB"
+    }
+  ],
+  "Pippin": [
+    {
+      "id": 202,
+      "show": "Pippin",
+      "tour": "First Broadway Revival",
+      "date": "2013-07-13",
+      "time": "E",
+      "master": "SunsetBlvd79",
+      "media_type": "video",
+      "cast": "Matthew James Thomas (Pippin), Patina Miller (Leading Player), Rachel Bay Jones (Catherine), Terrence Mann (Charles), Charlotte d'Amboise (Fastrada), Andrea Martin (Berthe), Erik Altemus (Lewis), Ashton Woerz (Theo)",
+      "notes": "Beautiful HD capture of the 2013 Tony-winning revival. I certainly see why Patina and Andrea won their Tonys. A sleek and stunning revival with performances and ideas to die for! Certainly not to be missed! A",
+      "amount_recorded": "complete",
+      "gifting_status": "Gift at your Discretion",
+      "limited_status": "Unrestricted",
+      "nft": false,
+      "format": "",
+      "size": ""
     }
   ],
   "The Pirates of Penzance": [

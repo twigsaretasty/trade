@@ -1051,7 +1051,6 @@
     "Sondheim on Sondheim | iSondheim: aMusical Revue | 2009 | Demo | Audio",
     "Sondheim on Sondheim | Broadway | 2010-04-29 | Unknown | Audio",
     "South Pacific | First Broadway Revival | 2008-03-15 (M) | juniper47 | Audio",
-    "South Pacific | First Broadway Revival | 2008-03-04 | SunsetBlvd79 | Video",
     "South Pacific | Carnegie Hall | 2005-06-09 | pro-shot | Video",
     "South Pacific | First Broadway Revival | 2008-03-19 | Unknown | Audio",
     "South Pacific | Lincoln Center Reunion Concert | 2024-12-09 | itsagutthing | Audio",
@@ -1219,7 +1218,6 @@
     "Sweet Charity | Off-Broadway Revival | 2016-11-12 (M) | Unknown | Audio",
     "Sweet Charity | Off-Broadway Revival | 2016-11-08 | bubbledress | Audio",
     "Sweet Charity | Off-Broadway Revival | 2016-12-30 (M) | Unknown | Audio",
-    "Sweet Charity | First Broadway Revival | 1986 | Unknown | Video",
     "Sweet Charity | First Broadway Revival | 1987-03-14 | house-cam | Video",
     "Sweet Charity | Off-Broadway Revival | 2016-11-04 | Unknown | Audio",
     "Sweet Charity | First Broadway Revival | 1986 | Unknown | Audio",
@@ -1523,7 +1521,6 @@
     "Next to Normal | Barrington Stage Company | 2024-08-22 | Unknown | Audio",
     "Next to Normal | Barrington Stage Company | 2024-08-18 | magicshowsandmiracles | Audio",
     "Next to Normal | Barrington Stage Company | 2024-09 | juniper47 | Video",
-    "The Office: A Musical Parody | Off-Broadway | 2025-08-07 | Medium Observation | Video",
     "On the Town | Third Broadway Revival | 2014-10-01 | SunsetBlvd79 | Video",
     "On the Town | Third Broadway Revival | 2014-11-07 | Token Goat | Audio",
     "On the Town | Third Broadway Revival | 2015-01-15 | cursetheflame | Audio",
@@ -2871,12 +2868,9 @@
     "Three Days of Rain | Broadway | 2006-04-13 | Pigerty | Video"
   ],
   "inprogress": [
-    "Pippin | First Broadway Revival | 2013-07-13 | SunsetBlvd79 | Video",
-    "The Lion King | Broadway | 1997-11-16 | Unknown | Video",
+    "Sweet Charity | First Broadway Revival | 1986 | Unknown | Video",
+    "South Pacific | First Broadway Revival | 2008-03-04 | SunsetBlvd79 | Video",
     "The Music Man | Third US National Tour (Non-Equity) | 2002-02-21 | house-cam | Video",
-    "Little Shop of Horrors | Off-Broadway Revival | 2022-02-13 (M) | shesmydoctor | Video",
-    "Groundhog Day | The Old Vic Revival | 2023-08-12 | bikinibottomday | Video",
-    "Lempicka | 29-Hour Reading | 2023-01-07 (M) | house-cam | Video",
-    "Lempicka | Broadway | 2024-05 (1) | StarCuffedJeans | Video"
+    "The Office: A Musical Parody | Off-Broadway | 2025-08-07 | Medium Observation | Video"
   ]
 }
