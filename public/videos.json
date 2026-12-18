@@ -3311,8 +3311,8 @@
       "gifting_status": "Gift at your Discretion",
       "limited_status": "Unrestricted",
       "nft": false,
-      "format": "",
-      "size": ""
+      "format": "MP4",
+      "size": "10.63 GB"
     }
   ],
   "Gutenberg! The Musical!": [
@@ -5784,8 +5784,8 @@
       "gifting_status": "Gift at your Discretion",
       "limited_status": "Unrestricted",
       "nft": false,
-      "format": "",
-      "size": ""
+      "format": "MP4",
+      "size": "2.74 GB"
     },
     {
       "id": 2027539,
@@ -5801,8 +5801,8 @@
       "gifting_status": "Gift at your Discretion",
       "limited_status": "Unrestricted",
       "nft": false,
-      "format": "",
-      "size": ""
+      "format": "MP4",
+      "size": "6.92 GB"
     }
   ],
   "The Lightning Thief: The Percy Jackson Musical": [
@@ -5856,8 +5856,8 @@
       "gifting_status": "Gift at your Discretion",
       "limited_status": "Unrestricted",
       "nft": false,
-      "format": "",
-      "size": ""
+      "format": "VOB (with smalls)",
+      "size": "2.48 GB"
     },
     {
       "id": 1117755,
@@ -6013,8 +6013,8 @@
       "gifting_status": "Gift at your Discretion",
       "limited_status": "Unrestricted",
       "nft": false,
-      "format": "",
-      "size": ""
+      "format": "MP4 x2",
+      "size": "7.4 GB"
     },
     {
       "id": 1130164,
@@ -7563,6 +7563,25 @@
       "size": "9.98 GB"
     }
   ],
+  "The Office: A Musical Parody": [
+    {
+      "id": 2019871,
+      "show": "The Office: A Musical Parody",
+      "tour": "Off-Broadway",
+      "date": "2025-08-07",
+      "time": "E",
+      "master": "Medium Observation",
+      "media_type": "video",
+      "cast": "Annabelle Grace Woodard (Michael Scott), Brayden Krikke (Jim Halpert/Andy Bernard), Madelyn Matthews (Pam Beesly/Erin Hannon), Nick Mason (Dwight Schrute/Others), Emma Puerta (Angela Martin/Others), Larie Rodriguez (Kelly Kapoor/Others), Emily Boggs (Phyllis Vance/Others), Daniel Starnes (Creed Bratton/Others)",
+      "notes": "Wonderful phone video of this goofy fun production. The left side of the screen is usually blurred to obstruct the audience’s faces. Very fun show, definitely a must watch for fans of The Office.",
+      "amount_recorded": "complete",
+      "gifting_status": "Never Gift",
+      "limited_status": "Unrestricted",
+      "nft": false,
+      "format": "MP4",
+      "size": "10.84 GB"
+    }
+  ],
   "Oh, Mary!": [
     {
       "id": 1155976,
@@ -8001,8 +8020,8 @@
       "gifting_status": "Gift at your Discretion",
       "limited_status": "Unrestricted",
       "nft": false,
-      "format": "",
-      "size": ""
+      "format": "VOB (with smalls)",
+      "size": "8.53 GB"
     }
   ],
   "The Pirates of Penzance": [
@@ -9393,6 +9412,25 @@
       "size": "3.56 GB"
     }
   ],
+  "South Pacific": [
+    {
+      "id": 29766,
+      "show": "South Pacific",
+      "tour": "First Broadway Revival",
+      "date": "2008-03-04",
+      "time": "E",
+      "master": "SunsetBlvd79",
+      "media_type": "video",
+      "cast": "Kelli O'Hara (Ensign Nellie Forbush), Paulo Szot (Emile de Becque), Matthew Morrison (Lt. Joseph Cable U.S.M.C.), Li Jun Li (Liat), Loretta Ables Sayre (Bloody Mary), Danny Burstein (Luther Billis), Skipp Sudduth (Captain George Brackett U.S.N.), Laurissa Romain (Ngana), Luka Kain (Jerome), Victor Hawks (Stewpot), Noah Weisberg (Professor), Sean Cullen (Commander William Harbison)",
+      "notes": "Beautiful production of this revival and beautifully captured. The cast was terrific and the set was huge and fantastic. A",
+      "amount_recorded": "complete",
+      "gifting_status": "Gift at your Discretion",
+      "limited_status": "Unrestricted",
+      "nft": false,
+      "format": "VOB (with smalls)",
+      "size": "7.75 GB"
+    }
+  ],
   "Spider-Man: Turn Off The Dark": [
     {
       "id": 1239,
@@ -9772,6 +9810,25 @@
       "nft": false,
       "format": "MP4 x2",
       "size": "12.30 GB"
+    }
+  ],
+  "Sweet Charity": [
+    {
+      "id": 22002,
+      "show": "Sweet Charity",
+      "tour": "First Broadway Revival",
+      "date": "1986",
+      "time": "U",
+      "master": "Unknown",
+      "media_type": "video",
+      "cast": "Debbie Allen (Charity Hope Valentine), Michael Rupert (Oscar Lindquist), Mark Jacoby (Vittorio Vidal), Bebe Neuwirth (Nickie), Carrie Nygren (Ursula), Allison M. Williams (Helene), Lee Wilkof (Herman), Dana Moore (Rosie), Mimi Quillin (Mimi)",
+      "notes": "Very nice capture of this beautiful revival of this Bob Fosse classic with its original revival cast including Debbie Allen, Bebe Neuwirth, and Michael Rupert. The production was recreated by Fosse himself with the help of Gwen Verdon before Fosses death the following year in 1987. The video quality is ok but very grainy and hard to make out the actors faces but is captured very well with many wide shots capturing the whole stage and action with plenty of zoom ins during specific scenes. The audio is as clear as a bell and surprisingly very good and listenable considering its age. The choreography recreated here is legendary and should be studied for years to come and the performances are top notch and hilarious. The audience reaction and laughter is golden. The video was recorded sometime time in 1986.",
+      "amount_recorded": "complete",
+      "gifting_status": "Gift at your Discretion",
+      "limited_status": "Unrestricted",
+      "nft": false,
+      "format": "VOB (with smalls)",
+      "size": "4.25 GB"
     }
   ],
   "Sympathy Jones": [
