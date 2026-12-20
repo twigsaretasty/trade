@@ -1,5 +1,6 @@
 {
-  "thisWeekIns": [
+  "thisWeekIns": [],
+  "lastWeekIns": [
     "Pippin | First Broadway Revival | 2013-07-13 | SunsetBlvd79 (video)",
     "The Lion King | Broadway | 1997-11-16 | Unknown (video)",
     "Sweet Charity | First Broadway Revival | 1986 | Unknown (video)",
@@ -9,8 +10,5 @@
     "The Office: A Musical Parody | Off-Broadway | 2025-08-07 | Medium Observation (video)",
     "Lempicka | 29-Hour Reading | 2023-01-07 | house-cam (video)",
     "Lempicka | Broadway | 2024-05 (1) | StarCuffedJeans (video)"
-  ],
-  "lastWeekIns": [
-    "Anastasia | Hale Centre Theatre | 2026-12-07 | twigsaretasty (audio)"
   ]
 }
